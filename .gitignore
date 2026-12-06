@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+local_runs/
+data/raw/
+models/
+*.bin
+*.elf
+*.hex
+*.wav
+*.zip

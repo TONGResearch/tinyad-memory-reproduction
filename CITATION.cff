@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Cite the paper for the method; this repository is an independent preparation artifact."
+title: "TinyAD memory scheduling: independent reproduction preparation"
+type: software
+version: 0.0.1
+date-released: 2026-12-06
+authors:
+  - family-names: Li
+    given-names: Jiatong
+license: MIT
+url: "https://github.com/TONGResearch/tinyad-memory-reproduction"
+references:
+  - type: article
+    title: "TinyAD: Memory-efficient anomaly detection for time series data in Industrial IoT"
+    authors:
+      - family-names: Sun
+        given-names: Yuting
+      - family-names: Chen
+        given-names: Tong
+      - family-names: Nguyen
+        given-names: Quoc Viet Hung
+      - family-names: Yin
+        given-names: Hongzhi
+    year: 2023
+    url: "https://arxiv.org/abs/2303.03611"
