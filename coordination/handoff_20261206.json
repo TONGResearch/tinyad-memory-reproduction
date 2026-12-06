@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-06",
+  "kind": "preparation_handoff_not_experiment",
+  "source_documents": [
+    {
+      "name": "复现目标与标准_协作说明书.md",
+      "sha256": "c9c26913b9cd874b7272648430225f3c544ad60934554ff11c7cab821d60f434"
+    },
+    {
+      "name": "ToyCar复现_审计与整改指令.md",
+      "sha256": "dcd4f796e9698acb76f26448ecb1d192a3b04892de58d231ec7ac7d41c66b455"
+    },
+    {
+      "name": "算力匹配与多AI协作_说明.md",
+      "sha256": "6b67d99d0811876ac0478e981e8b60c0e253d1ea087e93f3169e90b1163eb786"
+    }
+  ],
+  "active_scope": "Independent TinyAD preparation; separate targeted maintenance PR for legacy ToyCar",
+  "current_execution_host": "Windows i9-13900H / 32GB / RTX 4060 Laptop 8GB",
+  "mac_role_for_tinyad": "No required execution role; optional independent review through forwarded files",
+  "cuda_execution_verified": false,
+  "board_execution_verified": false,
+  "paid_compute_authorized": false,
+  "minimum_stochastic_seeds_for_completion": 3,
+  "pilot_is_not_completion": true,
+  "preferred_next_roles": {
+    "Claude": "Resolve paper/data/graph settings and review future implementation",
+    "Doubao": "Audit evidence against the supplied completion standards",
+    "ChatGPT_Codex": "Runnable preparation scripts, source/API checks and receipts",
+    "Maintainer": "Confirm physical connections and measurement conditions; route files between collaborators"
+  },
+  "next_gate": "Resolve configs/study.json unresolved items before model training or claims of reproduction",
+  "legacy_maintenance_pr": "https://github.com/TONGResearch/mlperf-tiny-toycar-reproduction/pull/1",
+  "legacy_checks_scope": "Published artifacts and metrics only; no new inference",
+  "communication": "Maintainer forwards files and commit IDs; no automatic inter-AI synchronization is established",
+  "deadline": "2027-01-31"
+}
