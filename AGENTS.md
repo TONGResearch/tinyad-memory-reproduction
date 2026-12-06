@@ -19,3 +19,12 @@ failure and result version. Test data cannot select models or calibration.
 Save a run receipt and a concise handoff after each work session. Commit one
 logical verified change at a time; use actual dates and never manufacture past
 history or commits to meet a count. Do not import ToyCar outcomes as TinyAD data.
+
+The additional collaboration brief assigns preferred next roles: Claude for
+long implementation/paper-reading work, Doubao for acceptance review, and
+ChatGPT/Codex for prototypes, API/source checks and runnable handoff scripts.
+The maintainer's explicit task assignment takes precedence over that default.
+Pass files and commit IDs through the maintainer, rather than assuming that
+other AI chats can see this working directory or have received a message.
+Budget statements do not authorize spending. A pilot with fewer seeds is a pilot;
+it cannot satisfy the full study's minimum of three stochastic seeds.
