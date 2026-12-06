@@ -1,0 +1,35 @@
+{
+  "kind": "preparation_host_inventory_not_experiment",
+  "recorded_at": "2026-12-06T16:24:43.956025+08:00",
+  "timezone": "Asia/Shanghai",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13900H",
+  "logical_processors": 20,
+  "memory": {
+    "physical_bytes": 33968353280,
+    "available_bytes": 16689156096
+  },
+  "workspace_disk_free_bytes": 615911669760,
+  "python": "3.12.14",
+  "packages_in_this_interpreter": {
+    "numpy": "2.3.5",
+    "tensorflow": null,
+    "torch": null,
+    "scipy": null
+  },
+  "tools_on_path": {
+    "git": true,
+    "arm-none-eabi-gcc": false,
+    "STM32_Programmer_CLI": false,
+    "STM32CubeIDE": false
+  },
+  "gpu_driver_probe": {
+    "exit_code": 0,
+    "stdout": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.01, 8188 MiB",
+    "stderr": ""
+  },
+  "cuda_framework_execution_verified": false,
+  "board_connection_verified": false,
+  "script_sha256": "6658dc5e4240546c69f41913a7ff8d727a940d96b938e0a9d255686c4f3ff69b",
+  "scope": "PATH inventory does not prove a tool is absent from the whole machine"
+}

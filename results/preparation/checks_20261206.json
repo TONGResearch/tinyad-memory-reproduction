@@ -1,0 +1,47 @@
+{
+  "kind": "preparation_checks_not_scientific_reproduction",
+  "status": "passed",
+  "recorded_at": "2026-12-06T16:26:44.831577+08:00",
+  "checks": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stdout": "",
+      "stderr": "test_board_claim_without_method_rejected (test_evidence.EvidenceTests.test_board_claim_without_method_rejected) ... ok\ntest_completed_without_file_rejected (test_evidence.EvidenceTests.test_completed_without_file_rejected) ... ok\ntest_hash_tampering_rejected (test_evidence.EvidenceTests.test_hash_tampering_rejected) ... ok\ntest_no_readiness_from_removing_unresolved_only (test_evidence.EvidenceTests.test_no_readiness_from_removing_unresolved_only) ... ok\ntest_path_escape_rejected (test_evidence.EvidenceTests.test_path_escape_rejected) ... ok\ntest_planned_measurement_rejected (test_evidence.EvidenceTests.test_planned_measurement_rejected) ... ok\ntest_three_distinct_seeds_required (test_evidence.EvidenceTests.test_three_distinct_seeds_required) ... ok\ntest_wrong_paper_rejected (test_evidence.EvidenceTests.test_wrong_paper_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.020s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "scripts/check_readiness.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stdout": "{\n  \"preparation_valid\": true,\n  \"scientific_reproduction_ready\": false,\n  \"scope\": \"Preparation checks only; no model or board result verified\",\n  \"blockers\": [\n    \"Author code availability and independent-reimplementation disclosure\",\n    \"Exact paper SKAB file/subset and dataset version\",\n    \"Complete graph: padding, strides, depth multiplier, nonlinearities, FC widths\",\n    \"Training objective, optimizer, learning rate, epochs and normal/anomaly usage\",\n    \"Window stride, split granularity and leakage-safe handling of overlapping windows\",\n    \"Scoring, threshold selection and F1 evaluation convention\",\n    \"Paper kB units and peak-memory accounting boundary\",\n    \"Framework/runtime versions and cross-schedule numerical tolerance\",\n    \"Protocol is not frozen\",\n    \"Exact dataset subset is unverified\",\n    \"Data, graph, environment or scoring hashes are missing\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "scripts/check_readiness.py",
+        "--require-ready"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "stdout": "{\n  \"preparation_valid\": true,\n  \"scientific_reproduction_ready\": false,\n  \"scope\": \"Preparation checks only; no model or board result verified\",\n  \"blockers\": [\n    \"Author code availability and independent-reimplementation disclosure\",\n    \"Exact paper SKAB file/subset and dataset version\",\n    \"Complete graph: padding, strides, depth multiplier, nonlinearities, FC widths\",\n    \"Training objective, optimizer, learning rate, epochs and normal/anomaly usage\",\n    \"Window stride, split granularity and leakage-safe handling of overlapping windows\",\n    \"Scoring, threshold selection and F1 evaluation convention\",\n    \"Paper kB units and peak-memory accounting boundary\",\n    \"Framework/runtime versions and cross-schedule numerical tolerance\",\n    \"Protocol is not frozen\",\n    \"Exact dataset subset is unverified\",\n    \"Data, graph, environment or scoring hashes are missing\"\n  ]\n}\n",
+      "stderr": ""
+    }
+  ],
+  "scientific_results": []
+}

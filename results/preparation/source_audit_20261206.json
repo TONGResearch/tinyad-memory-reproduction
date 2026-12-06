@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-06",
+  "paper": {
+    "id": "2303.03611v1",
+    "url": "https://arxiv.org/html/2303.03611v1",
+    "author_code_verified": false,
+    "timing_reference_scope": "MCU simulation in Table V; F407 is a separate target extension"
+  },
+  "dataset_candidate": {
+    "repo": "waico/SKAB",
+    "commit": "b2c0d46c2971dcbfe71e26087b6d231998bb91c2",
+    "exact_paper_subset_verified": false
+  },
+  "separate_legacy_project": {
+    "repo": "TONGResearch/mlperf-tiny-toycar-reproduction",
+    "reviewed_commit": "8828dccfd66fe0eb8d7e6b4fa3cee96d36e202c8",
+    "migration_into_tinyad": false
+  },
+  "code_search_notes": [
+    "mohit1851/TinyAD-IIOT-Anomaly_Detection describes an independent replication and different dataset selections; not verified as author code and not imported.",
+    "sunhaohit/tiny-ad concerns an image/DINOv3 model, not this paper."
+  ]
+}
