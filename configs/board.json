@@ -1,0 +1,25 @@
+{
+  "target": "ALIENTEK Explorer STM32F407ZGT6",
+  "target_source": "maintainer-supplied collaboration brief, 2026-12-06",
+  "connection_verified": false,
+  "planned_clock_hz": 168000000,
+  "memory_regions": {
+    "SRAM1": {"bytes": 114688, "dma_accessible": true},
+    "SRAM2": {"bytes": 16384, "dma_accessible": true},
+    "CCM": {"bytes": 65536, "dma_accessible": false},
+    "Flash": {"bytes": 1048576, "dma_accessible": null}
+  },
+  "debug_transport": "SWD",
+  "toolchain_version": null,
+  "runtime_version": null,
+  "compiler_flags": null,
+  "linker_map_sha256": null,
+  "measurement_results": [],
+  "measurement_notes": [
+    "Static activation/arena bytes, heap peak, stack high-water mark and total RAM are separate quantities.",
+    "A malloc hook does not measure a statically allocated TFLM arena.",
+    "Stack painting must be confined to a linker-defined unused stack region; never overwrite all RAM.",
+    "Record region placement and clock for every board comparison.",
+    "DWT cycle counts and dataset wavelet DWT are unrelated uses of the acronym."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "project_id": "tinyad-memory-reproduction",
+  "stage": "preparation",
+  "frozen": false,
+  "paper": {
+    "arxiv_id": "2303.03611v1",
+    "url": "https://arxiv.org/html/2303.03611v1",
+    "implementation_origin": "independent reimplementation planned",
+    "author_verified_code_url": null
+  },
+  "candidate_dataset": {
+    "name": "SKAB",
+    "repository": "https://github.com/waico/SKAB",
+    "candidate_commit": "b2c0d46c2971dcbfe71e26087b6d231998bb91c2",
+    "channel": "RateRMS",
+    "paper_subset_identity_verified": false,
+    "selected_file": null,
+    "selected_file_sha256": null,
+    "split_manifest_sha256": null
+  },
+  "paper_reported_skab_settings": {
+    "window_length": 1200,
+    "split_fractions": [0.6, 0.1, 0.3],
+    "kernel_size": 3,
+    "regular_filters": 16,
+    "depthwise_filters": 32,
+    "patch_count": 3,
+    "memory_precision": "float32",
+    "source_sections": ["IV-A", "Table III", "Table IV"]
+  },
+  "proposed_training_seeds": [17, 42, 2026],
+  "planned_schedules": ["default", "in_place", "patch_by_patch", "combined"],
+  "graph_manifest_sha256": null,
+  "environment_lock_sha256": null,
+  "training_and_scoring_protocol_sha256": null,
+  "unresolved": [
+    "Author code availability and independent-reimplementation disclosure",
+    "Exact paper SKAB file/subset and dataset version",
+    "Complete graph: padding, strides, depth multiplier, nonlinearities, FC widths",
+    "Training objective, optimizer, learning rate, epochs and normal/anomaly usage",
+    "Window stride, split granularity and leakage-safe handling of overlapping windows",
+    "Scoring, threshold selection and F1 evaluation convention",
+    "Paper kB units and peak-memory accounting boundary",
+    "Framework/runtime versions and cross-schedule numerical tolerance"
+  ],
+  "deadline": "2027-01-31",
+  "main_completion_target": "2027-01-18"
+}
